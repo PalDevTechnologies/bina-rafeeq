@@ -1,0 +1,13 @@
+# env/secrets
+backend/.env
+.env
+.env.*
+# python
+.venv/
+__pycache__/
+*.pyc
+# node
+backend/node_modules/
+npm-debug.log*
+# macOS
+.DS_Store
